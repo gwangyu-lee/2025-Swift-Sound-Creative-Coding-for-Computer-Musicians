@@ -1,7 +1,7 @@
 # 2025-Swift-Sound-Creative-Coding-for-Computer-Musicians
 
 July 30–August 29, 2025\
-MARTE Lab, Department of Multimedia, Dongguk University, Seoul\
+MARTE Lab. Department of Multimedia, Dongguk University, Seoul\
 Led by Gwangyu Lee
 
 ## Useful Links
