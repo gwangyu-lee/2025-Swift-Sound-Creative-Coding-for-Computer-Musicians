@@ -1,6 +1,8 @@
 # 2025-Swift-Sound-Creative-Coding-for-Computer-Musicians
 
-MARTE Lab, Dept. of Multimedia, Dongguk University, Seoul    
+July 30–August 29, 2025\
+MARTE Lab, Department of Multimedia, Dongguk University, Seoul\
+Led by Gwangyu Lee
 
 ## Useful Links
 <a href="https://developer.apple.com/design/human-interface-guidelines/" target="_blank">Apple Design Guidelines</a>   
